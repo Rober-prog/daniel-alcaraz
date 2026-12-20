@@ -1,0 +1,4 @@
+1. Descomprime esta carpeta en tu escritorio.
+2. Abre la carpeta daniel-alcaraz en Visual Studio Code.
+3. Abre Codex y pega: Lee AGENTS.md y PROYECTO.md completos, revisa assets y aplica mi skill Desarrollo Maestro si está disponible. Implementa el proyecto completo siguiendo las fases y criterios de aceptación. Mantén todo en demo y ejecuta las pruebas. No publiques nada.
+4. Los recortes son referencias privadas de baja resolución; consigue fotos originales y autorización antes de publicar.

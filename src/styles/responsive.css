@@ -1,0 +1,1077 @@
+.demo-ribbon {
+  position: sticky;
+  top: 0;
+}
+.header {
+  top: 32px;
+}
+.hero:lang(ca) h1 {
+  font-size: clamp(72px, 7vw, 110px);
+}
+@media (max-width: 768px) {
+  .hero:lang(ca) h1 {
+    font-size: clamp(57px, 10.5vw, 81px);
+  }
+  .hero:lang(ca) .hero-content {
+    padding-top: 165px;
+  }
+}
+@media (min-width: 1600px) {
+  .hero-content {
+    padding-top: 220px;
+  }
+}
+@media (max-width: 1200px) {
+  .header {
+    padding: 0 4vw;
+  }
+  .desktop-nav {
+    gap: 16px;
+  }
+  .brand > span {
+    font-size: 11px;
+  }
+  .header-actions {
+    gap: 14px;
+  }
+  .desktop-nav a {
+    font-size: 9px;
+  }
+  .brand {
+    gap: 10px;
+  }
+  .brand img {
+    width: 40px;
+  }
+  .nav-book {
+    padding: 10px 14px;
+  }
+  .hero-content {
+    max-width: 700px;
+  }
+  .booking-aside {
+    padding: 50px 30px;
+  }
+  .booking-workspace {
+    padding: 40px 30px;
+  }
+  .stepper {
+    gap: 3px;
+  }
+  .stepper > button {
+    gap: 6px;
+  }
+  .stepper small {
+    font-size: 7px;
+  }
+  .service-card {
+    padding: 25px;
+  }
+  .notification-layout {
+    gap: 20px;
+  }
+  .notifications-section .section-heading {
+    gap: 30px;
+  }
+}
+@media (max-width: 1080px) {
+  .desktop-nav {
+    display: none;
+  }
+  .mobile-menu {
+    display: inline-flex;
+  }
+  .header {
+    padding: 0 5vw;
+    height: 86px;
+    margin-bottom: -86px;
+  }
+  .booking-page {
+    padding-top: 86px;
+  }
+  .hero {
+    min-height: 740px;
+  }
+  .hero-content {
+    padding-top: 180px;
+  }
+  .hero h1 {
+    font-size: 100px;
+  }
+  .hero-art {
+    left: 45%;
+  }
+  .hero-content {
+    max-width: 700px;
+  }
+  .salon-section {
+    gap: 8%;
+    padding-top: 90px;
+    padding-bottom: 90px;
+  }
+  .salon-visual {
+    height: 490px;
+  }
+  .visual-word {
+    font-size: 64px;
+  }
+  .image-note {
+    right: -20px;
+    width: 180px;
+  }
+  .salon-copy p {
+    font-size: 13px !important;
+  }
+  .salon-copy .eyebrow {
+    font-size: 9px !important;
+  }
+  .service-card h3 {
+    font-size: 30px;
+  }
+  .service-bottom > span {
+    font-size: 8px;
+  }
+  .contact-section {
+    gap: 6%;
+  }
+  .contact-details {
+    gap: 25px;
+  }
+  .statement-strip p {
+    font-size: 23px;
+  }
+  .statement-strip {
+    gap: 15px;
+  }
+  .statement-strip > span:first-child {
+    font-size: 7px;
+  }
+  .agenda-page {
+    padding-top: 120px;
+  }
+  .notification-layout {
+    grid-template-columns: 1fr 1fr;
+  }
+  .notification-item {
+    padding: 15px 8px;
+    gap: 8px;
+  }
+  .notification-kind {
+    gap: 8px;
+  }
+  .notification-kind small {
+    font-size: 7px;
+  }
+  .booking-aside h1 {
+    font-size: 58px;
+  }
+  .professional-choices {
+    gap: 8px;
+  }
+  .professional-choice {
+    padding: 20px 10px;
+  }
+  .professional-choice strong {
+    font-size: 9px;
+  }
+  .professional-choice small {
+    font-size: 8px;
+  }
+  .stepper > button {
+    flex-direction: column;
+  }
+  .stepper small {
+    text-align: center;
+  }
+  .hero-coordinates {
+    font-size: 7px;
+  }
+}
+@media (max-width: 768px) {
+  .section-shell {
+    padding: 72px 24px;
+  }
+  .demo-ribbon {
+    font-size: 8px;
+    justify-content: flex-start;
+    padding: 0 20px;
+  }
+  .ribbon-detail {
+    display: none;
+  }
+  .demo-ribbon > a {
+    right: 20px;
+    font-size: 8px;
+  }
+  .header {
+    height: 78px;
+    margin-bottom: -78px;
+    padding: 0 24px;
+  }
+  .brand img {
+    width: 38px;
+    height: 33px;
+  }
+  .brand > span {
+    font-size: 10px;
+    letter-spacing: 0.14em;
+  }
+  .brand small {
+    font-size: 6px;
+    margin-top: 6px;
+  }
+  .header-actions {
+    gap: 12px;
+  }
+  .header .nav-book {
+    display: none;
+  }
+  .language-switch {
+    gap: 1px;
+  }
+  .language-switch button {
+    min-width: 25px;
+  }
+  .hero {
+    min-height: 750px;
+    height: calc(100svh - 32px);
+    max-height: 950px;
+  }
+  .hero-art {
+    position: absolute;
+    inset: 80px -50% -150px 14%;
+  }
+  .hero-content {
+    padding: 148px 24px 100px;
+    max-width: 100%;
+  }
+  .hero h1 {
+    font-size: clamp(76px, 13vw, 100px);
+    line-height: 0.94;
+  }
+  .hero-content > .eyebrow {
+    font-size: 7px;
+    letter-spacing: 0.15em;
+    gap: 8px;
+    margin-bottom: 33px;
+  }
+  .hero-content > .eyebrow > span {
+    width: 20px;
+  }
+  .hero-description {
+    font-size: 12px;
+    max-width: 310px;
+    margin-top: 25px;
+  }
+  .hero-buttons {
+    gap: 20px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+  }
+  .hero-buttons .button {
+    font-size: 11px;
+    gap: 20px;
+  }
+  .hero-buttons .text-link {
+    font-size: 10px;
+    gap: 12px;
+  }
+  .hero-note {
+    font-size: 20px;
+    margin-top: 40px;
+  }
+  .hero-bottom {
+    left: 24px;
+    right: 24px;
+    bottom: 28px;
+  }
+  .hero-bottom > a {
+    font-size: 8px;
+    gap: 8px;
+  }
+  .hero-coordinates {
+    display: none;
+  }
+  .art-caption {
+    font-size: 6px;
+    max-width: 150px;
+    text-align: right;
+  }
+  .hero-index {
+    right: 22px;
+    top: 38%;
+    font-size: 8px;
+  }
+  .statement-strip {
+    padding: 22px 24px;
+    gap: 20px;
+  }
+  .statement-strip > span:first-child {
+    display: none;
+  }
+  .statement-strip p {
+    font-size: 24px;
+    line-height: 1.15;
+  }
+  .statement-strip p em {
+    display: block;
+  }
+  .statement-strip > svg {
+    margin-left: auto;
+  }
+  .salon-section {
+    grid-template-columns: 1fr;
+    gap: 75px;
+  }
+  .salon-visual {
+    height: 470px;
+    max-width: 500px;
+    margin-right: 20px;
+  }
+  .visual-word {
+    font-size: 86px;
+  }
+  .image-note {
+    right: -20px;
+    bottom: -25px;
+    width: 190px;
+    font-size: 25px;
+  }
+  .salon-copy {
+    max-width: 500px;
+  }
+  .salon-copy > .eyebrow {
+    margin-bottom: 22px;
+  }
+  .salon-copy > p:not(.eyebrow) {
+    margin-top: 25px;
+    max-width: none;
+    font-size: 14px !important;
+  }
+  .salon-copy h2 {
+    font-size: 65px;
+  }
+  .salon-signature {
+    margin: 25px 0;
+  }
+  .section-heading {
+    gap: 25px;
+    margin-bottom: 32px;
+    align-items: start;
+    flex-direction: column;
+  }
+  .section-heading h2 {
+    font-size: 60px;
+  }
+  .section-heading .eyebrow {
+    font-size: 9px;
+    margin-bottom: 20px;
+  }
+  .section-heading > p {
+    max-width: 450px;
+    font-size: 13px;
+  }
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .service-card {
+    padding: 25px 20px;
+  }
+  .service-card h3 {
+    font-size: 30px;
+  }
+  .service-card > p {
+    font-size: 11px;
+    min-height: 65px;
+  }
+  .service-top {
+    margin-bottom: 30px;
+  }
+  .service-bottom {
+    align-items: center;
+    gap: 5px;
+  }
+  .service-bottom > span {
+    font-size: 8px;
+    max-width: 130px;
+    line-height: 1.7;
+  }
+  .service-bottom a {
+    min-width: 35px;
+  }
+  .services-section > .fine-print {
+    font-size: 9px;
+    display: block;
+  }
+  .philosophy-section {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .philosophy-art {
+    position: absolute;
+    inset: -40px -40% -150px 4%;
+  }
+  .philosophy-copy {
+    width: 100%;
+    padding: 45px 24px 70px;
+    margin: 0;
+  }
+  .philosophy-copy h2 {
+    font-size: 70px;
+  }
+  .philosophy-copy > p:not(.eyebrow) {
+    max-width: 430px;
+    font-size: 13px;
+  }
+  .philosophy-copy > .eyebrow {
+    font-size: 8px;
+  }
+  .philosophy-caption {
+    left: 24px;
+    bottom: 24px;
+    font-size: 7px;
+  }
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .gallery-item img {
+    height: 300px;
+  }
+  .gallery-item:nth-child(3n + 2) {
+    margin-top: 0;
+  }
+  .gallery-item:nth-child(3n + 2) img {
+    height: 300px;
+  }
+  .gallery-item:nth-child(even) {
+    margin-top: 30px;
+  }
+  .gallery-item:nth-child(even) img {
+    height: 245px;
+  }
+  .gallery-item > span {
+    padding: 50px 14px 16px;
+  }
+  .gallery-item strong {
+    font-size: 23px;
+    max-width: 85%;
+  }
+  .gallery-item small {
+    font-size: 6px;
+  }
+  .gallery-item svg {
+    right: 12px;
+    bottom: 18px;
+    width: 16px;
+  }
+  .gallery-filters {
+    gap: 22px;
+  }
+  .gallery-filters button {
+    font-size: 10px;
+  }
+  .reviews-section h2 {
+    font-size: 48px;
+  }
+  .contact-section {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+  .contact-title h2 {
+    font-size: 65px;
+  }
+  .contact-details {
+    gap: 35px 25px;
+  }
+  .contact-details h3 {
+    font-size: 9px;
+  }
+  .contact-details p {
+    font-size: 11px;
+  }
+  .footer {
+    padding: 45px 24px 95px;
+  }
+  .footer-top {
+    flex-wrap: wrap;
+    gap: 25px;
+    position: relative;
+    padding-bottom: 25px;
+  }
+  .footer-top > p {
+    max-width: 70%;
+    font-size: 9px;
+  }
+  .footer-top > svg {
+    position: absolute;
+    right: 0;
+    bottom: 40px;
+  }
+  .footer-bottom {
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 20px;
+    font-size: 8px;
+  }
+  .footer-bottom nav {
+    gap: 20px;
+  }
+  .mobile-book {
+    display: flex;
+    position: fixed;
+    bottom: 14px;
+    bottom: calc(14px + env(safe-area-inset-bottom));
+    right: 20px;
+    left: 20px;
+    z-index: 25;
+    min-height: 48px;
+    font-size: 11px;
+    justify-content: space-between;
+    padding: 12px 20px;
+    box-shadow: 0 4px 25px #0e150f33;
+  }
+  .booking-page {
+    padding-top: 78px;
+    grid-template-columns: 1fr;
+  }
+  .booking-aside {
+    padding: 45px 24px 35px;
+  }
+  .booking-aside h1 {
+    font-size: 52px;
+    margin: 18px 0;
+    white-space: normal;
+    max-width: 300px;
+  }
+  .booking-aside > .eyebrow {
+    font-size: 8px;
+  }
+  .booking-aside > p:not(.eyebrow) {
+    font-size: 11px;
+    max-width: 70%;
+  }
+  .booking-art {
+    inset: -15% -40% -50% 30%;
+  }
+  .aside-caption {
+    display: none;
+  }
+  .aside-footer {
+    margin-top: 20px;
+    font-size: 8px;
+  }
+  .booking-workspace {
+    padding: 24px 24px 50px;
+  }
+  .stepper {
+    margin-bottom: 18px;
+  }
+  .stepper > button {
+    flex-direction: row;
+    gap: 6px;
+  }
+  .stepper small {
+    font-size: 7px;
+    max-width: 44px;
+    text-align: left;
+  }
+  .stepper > button > span {
+    width: 23px;
+    height: 23px;
+    font-size: 8px;
+  }
+  .demo-notice {
+    font-size: 8px;
+    padding: 10px;
+    gap: 7px;
+    margin-bottom: 28px;
+  }
+  .wizard-panel h2 {
+    font-size: 37px;
+    margin-bottom: 24px;
+  }
+  .service-choice {
+    padding: 14px 16px;
+  }
+  .service-choice strong {
+    font-size: 24px;
+  }
+  .service-choice small {
+    font-size: 9px;
+  }
+  .professional-choices {
+    grid-template-columns: 1fr;
+  }
+  .professional-choice {
+    display: grid;
+    grid-template-columns: 50px 1fr 20px;
+    text-align: left;
+    min-height: auto;
+    gap: 8px 16px;
+    padding: 18px;
+  }
+  .professional-avatar {
+    grid-row: span 2;
+    width: 50px;
+    height: 50px;
+    font-size: 30px;
+  }
+  .professional-choice strong {
+    font-size: 12px;
+  }
+  .professional-choice small {
+    font-size: 9px;
+    grid-column: 2;
+  }
+  .professional-choice .radio-dot {
+    grid-row: 1/3;
+    grid-column: 3;
+    margin: 0;
+  }
+  .calendar-input {
+    margin-bottom: 18px;
+  }
+  .calendar-input input {
+    font-size: 11px;
+    max-width: 175px;
+  }
+  .date-strip {
+    gap: 5px;
+  }
+  .date-strip button small {
+    font-size: 7px;
+  }
+  .date-strip button {
+    padding: 12px 4px;
+  }
+  .time-slots {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    max-height: 330px;
+  }
+  .time-slots button {
+    font-size: 10px;
+  }
+  .wizard-actions {
+    margin-top: 25px;
+    padding-top: 25px;
+  }
+  .wizard-actions .button {
+    font-size: 9px;
+    gap: 12px;
+    padding: 14px;
+  }
+  .wizard-actions .text-link {
+    font-size: 10px;
+  }
+  .booking-summary dd {
+    font-size: 11px;
+    max-width: 65%;
+  }
+  .result-page {
+    padding-top: 140px;
+    padding-bottom: 70px;
+  }
+  .result-page h1 {
+    font-size: 51px;
+  }
+  .result-subtitle {
+    font-size: 12px;
+  }
+  .result-page .button {
+    font-size: 10px;
+    gap: 14px;
+  }
+  .result-page .text-link {
+    font-size: 11px;
+  }
+  .legal-page {
+    padding-top: 135px;
+  }
+  .legal-page h1 {
+    font-size: 56px;
+  }
+  .legal-page .lead {
+    font-size: 15px;
+  }
+  .legal-page h2 {
+    font-size: 14px;
+  }
+  .legal-page p {
+    font-size: 12px;
+  }
+  .modal-inner {
+    padding: 60px 24px 26px;
+  }
+  .modal h2 {
+    font-size: 38px;
+  }
+  .modal p {
+    font-size: 12px;
+  }
+  .agenda-page {
+    padding-top: 110px;
+    padding-bottom: 55px;
+  }
+  .admin-banner {
+    font-size: 8px;
+    margin-bottom: 28px;
+    align-items: start;
+    line-height: 1.8;
+  }
+  .admin-banner > span {
+    display: none;
+  }
+  .agenda-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 26px;
+    margin-bottom: 30px;
+  }
+  .agenda-heading h1 {
+    font-size: 56px;
+  }
+  .agenda-heading .eyebrow {
+    font-size: 8px;
+    margin-bottom: 18px;
+  }
+  .agenda-heading .button {
+    font-size: 9px;
+    min-height: 48px;
+    padding: 12px 15px;
+    gap: 10px;
+  }
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+    margin-bottom: 25px;
+  }
+  .kpi-grid > div {
+    padding: 20px;
+    gap: 15px;
+    border-bottom: 1px solid var(--line);
+  }
+  .kpi-grid > div:nth-child(even) {
+    border-right: 0;
+  }
+  .kpi-grid > div:nth-child(3) {
+    border-bottom: 0;
+  }
+  .kpi-grid > div:nth-child(4) {
+    border-bottom: 0;
+  }
+  .kpi-grid span {
+    font-size: 9px;
+  }
+  .kpi-grid strong {
+    font-size: 38px;
+  }
+  .agenda-toolbar {
+    padding: 12px;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  .date-navigator {
+    gap: 0;
+    max-width: 100%;
+    margin: 0;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .date-navigator input {
+    font-size: 11px;
+    max-width: 200px;
+  }
+  .segmented {
+    width: 100%;
+    justify-content: stretch;
+  }
+  .segmented button {
+    flex: 1;
+    min-height: 38px;
+  }
+  .agenda-toolbar label {
+    width: calc(50% - 5px);
+  }
+  .agenda-toolbar select {
+    min-width: 0;
+    width: 100%;
+    font-size: 8px;
+    padding: 8px;
+    min-height: 44px;
+  }
+  .agenda-columns {
+    padding: 16px 12px;
+  }
+  .appointment-card {
+    padding: 16px 12px;
+    gap: 14px;
+  }
+  .appointment-time {
+    min-width: 40px;
+  }
+  .appointment-time strong {
+    font-size: 20px;
+  }
+  .appointment-time small {
+    font-size: 8px;
+  }
+  .appointment-main h3 {
+    font-size: 26px;
+  }
+  .appointment-main .eyebrow {
+    font-size: 7px;
+  }
+  .status-pill {
+    font-size: 7px;
+    padding: 3px 6px;
+  }
+  .appointment-main p {
+    font-size: 9px;
+  }
+  .appointment-actions {
+    gap: 4px 14px;
+  }
+  .appointment-actions > a,
+  .appointment-actions > button {
+    font-size: 8px;
+    min-height: 36px;
+  }
+  .agenda-day h2 {
+    font-size: 10px;
+  }
+  .week-view {
+    grid-template-columns: repeat(7, 180px);
+  }
+  .notifications-section {
+    margin-top: 55px;
+  }
+  .notifications-section .section-heading h2 {
+    font-size: 43px;
+  }
+  .notifications-section .section-heading > p {
+    font-size: 11px;
+  }
+  .notification-clock {
+    padding: 15px 12px;
+    gap: 8px;
+  }
+  .notification-clock > span {
+    font-size: 8px;
+  }
+  .notification-clock > .button-row {
+    margin-top: 10px;
+    width: 100%;
+    gap: 10px;
+  }
+  .notification-clock .button {
+    font-size: 8px;
+    padding: 9px 10px;
+  }
+  .notification-clock .text-link {
+    font-size: 8px;
+  }
+  .notification-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .notification-list {
+    max-height: 360px;
+  }
+  .notification-kind strong {
+    font-size: 10px;
+  }
+  .notification-kind small {
+    font-size: 8px;
+  }
+  .notification-item {
+    gap: 10px;
+    padding: 16px 4px;
+  }
+  .chat-body {
+    padding: 20px 16px;
+    min-height: 240px;
+  }
+  .chat-heading {
+    padding: 16px;
+  }
+  .chat-bubble p {
+    font-size: 11px;
+  }
+  .closures-panel > div {
+    gap: 8px;
+    font-size: 8px;
+  }
+  .closures-panel h2 {
+    font-size: 11px;
+  }
+  .reset-row {
+    align-items: start;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .reset-row p {
+    font-size: 8px;
+  }
+  .empty-state {
+    font-size: 11px;
+    padding: 25px 18px;
+  }
+  .storage-warning {
+    margin-top: 78px;
+    font-size: 10px;
+    padding: 15px 24px;
+  }
+}
+@media (max-width: 390px) {
+  .header {
+    padding: 0 18px;
+  }
+  .brand {
+    gap: 8px;
+  }
+  .brand > span {
+    font-size: 9px;
+    letter-spacing: 0.12em;
+  }
+  .brand img {
+    width: 33px;
+  }
+  .header-actions {
+    gap: 6px;
+  }
+  .hero-content {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .hero h1 {
+    font-size: 77px;
+  }
+  .hero-content > .eyebrow {
+    font-size: 6px;
+  }
+  .hero-buttons {
+    gap: 18px;
+  }
+  .hero-buttons .button {
+    font-size: 10px;
+    padding: 14px 19px;
+    gap: 18px;
+  }
+  .hero-buttons .text-link {
+    font-size: 9px;
+    gap: 10px;
+  }
+  .section-shell {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .service-card {
+    padding: 22px 15px;
+  }
+  .service-card h3 {
+    font-size: 27px;
+  }
+  .service-card p {
+    font-size: 10px;
+  }
+  .service-bottom > span {
+    font-size: 7px;
+  }
+  .gallery-item img {
+    height: 250px;
+  }
+  .gallery-item:nth-child(even) img {
+    height: 210px;
+  }
+  .gallery-item strong {
+    font-size: 20px;
+  }
+  .gallery-filters {
+    gap: 22px;
+  }
+  .booking-workspace {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  .stepper small {
+    display: none;
+  }
+  .stepper {
+    justify-content: space-between;
+  }
+  .stepper > button {
+    min-width: 44px;
+    justify-content: center;
+  }
+  .booking-aside {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .booking-aside > p:not(.eyebrow) {
+    max-width: 78%;
+  }
+  .hero-note {
+    font-size: 18px;
+  }
+  .contact-details {
+    grid-template-columns: 1fr;
+  }
+  .footer-bottom nav {
+    gap: 15px;
+  }
+  .notification-clock .button-row {
+    gap: 8px;
+  }
+  .notification-clock .button {
+    font-size: 7px;
+    padding: 9px;
+  }
+  .admin-banner {
+    font-size: 7px;
+  }
+  .hero-bottom {
+    left: 20px;
+    right: 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  .hero-art {
+    transform: none;
+  }
+}
+@media (forced-colors: active) {
+  .button,
+  .choice,
+  .time-slots button,
+  .radio-dot {
+    border: 1px solid ButtonText;
+  }
+  .hero,
+  .philosophy-section,
+  .footer {
+    background: Canvas;
+    color: CanvasText;
+  }
+  .hero-art,
+  .philosophy-art {
+    display: none;
+  }
+  .hero-description,
+  .hero-note,
+  .hero h1 em {
+    color: CanvasText;
+  }
+}
