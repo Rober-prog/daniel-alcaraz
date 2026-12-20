@@ -89,6 +89,8 @@ Playwright prueba el **bundle compilado** y usa Microsoft Edge instalado (Chromi
 
 ## Preparación para Cloudflare Pages
 
+Estado de la subida autorizada y del acceso protegido: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md). El repositorio privado de GitHub ya está creado; el contenido de la demo espera la activación de Cloudflare Access. La URL provisional de Pages solo muestra una página genérica de preparación.
+
 Configuración de compilación: `npm run build`, directorio de salida **`dist`**, Node 22 LTS, variable `VITE_DEMO_MODE=true`. Se incluye `wrangler.toml` para identificar el proyecto Pages, pero no se ha ejecutado ningún despliegue. Para un checkout reproducible se puede usar `npm ci` con el lockfile.
 
 - `_redirects`: fallback SPA para rutas profundas.
