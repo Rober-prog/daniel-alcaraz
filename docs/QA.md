@@ -53,7 +53,7 @@ La reserva funciona solo en este navegador. No hay autenticación, backend trans
 
 Antes de producción: validar los datos, horario, festivos, equipo, catálogo y tarifas con el titular; conseguir fotos autorizadas y logo original; completar textos legales y política de cancelación; implementar backend, control de acceso, auditoría y proveedor oficial de WhatsApp con secretos en servidor. Retirar la agenda demo del bundle de producción. Confirmar dominio, acceso privado, metadatos/SEO y pruebas en dispositivos/navegadores objetivo. La lista completa aparece en PROYECTO.md §11 y README.
 
-**Estado de entrega: demo local funcional, bundle estático preparado para Cloudflare Pages; no publicado.**
+**Estado de entrega:** workflow de GitHub Pages añadido; primera publicación pendiente de push y activación correcta. La demo pública no tendrá funciones reales de reserva, mensajería ni pagos.
 
 ## Actualización de galería · 20/12/2026
 

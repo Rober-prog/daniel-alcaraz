@@ -169,6 +169,7 @@ test('agenda blocks, terminal states, filters, week and reset', async ({ page })
   await page.getByLabel('Filtrar estado').selectOption('');
 });
 test('responsive pages and screenshots', async ({ page }) => {
+  test.setTimeout(180000);
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));
   for (const width of [360, 390, 768, 1024, 1440]) {

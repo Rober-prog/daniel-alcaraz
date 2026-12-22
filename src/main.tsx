@@ -17,8 +17,13 @@ import './styles/responsive.css';
 // Every new opening or reload of the landing starts at its cover.
 // Section anchors remain available once the visitor is navigating within the site.
 window.history.scrollRestoration = 'manual';
-if (window.location.pathname === '/') {
-  window.history.replaceState(window.history.state, '', `/${window.location.search}`);
+const appBasePath = import.meta.env.BASE_URL;
+const appRootPath = appBasePath.endsWith('/') ? appBasePath : `${appBasePath}/`;
+if (
+  window.location.pathname === appRootPath ||
+  window.location.pathname === appRootPath.slice(0, -1)
+) {
+  window.history.replaceState(window.history.state, '', `${appRootPath}${window.location.search}`);
   window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
 }
 
@@ -47,7 +52,7 @@ createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <LanguageProvider>
       <DemoProvider>
-        <BrowserRouter>
+        <BrowserRouter basename={appBasePath}>
           <Suspense
             fallback={
               <div className="page-loading" aria-busy="true">

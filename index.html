@@ -1,2 +1,25 @@
 <!doctype html>
-<html lang="es"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="theme-color" content="#181a17"/><meta name="robots" content="noindex,nofollow"/><meta name="description" content="Propuesta privada de Salón Daniel Alcaraz. Color, forma y cuidado en Olesa de Montserrat. Reservas de demostración."/><title>Salón Daniel Alcaraz · Tu cabello. Tu esencia.</title><link rel="icon" type="image/svg+xml" href="/favicon.svg"/></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#181a17" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta
+      name="description"
+      content="Propuesta de Salón Daniel Alcaraz. Color, forma y cuidado en Olesa de Montserrat. Reservas de demostración."
+    />
+    <title>Salón Daniel Alcaraz · Tu cabello. Tu esencia.</title>
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+  </head>
+  <body>
+    <script>
+      const redirect = new URLSearchParams(window.location.search).get('p');
+      if (redirect) {
+        window.history.replaceState(null, '', `%BASE_URL%${redirect.replace(/^\/+/, '')}`);
+      }
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -6,13 +6,14 @@ import type { TranslationKey } from '../i18n/dictionaries';
 import { services } from '../data/config';
 import { Modal } from '../components/Modal';
 import { HairArt } from '../components/HairArt';
+const publicAsset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
 const artworks = [
   {
     id: 1,
     category: 'filterColor',
     title: 'art1',
     alt: 'galleryPhoto1Alt',
-    src: '/images/trabajo1.webp',
+    src: publicAsset('images/trabajo1.webp'),
     width: 765,
     height: 1020,
   },
@@ -21,7 +22,7 @@ const artworks = [
     category: 'filterColor',
     title: 'art2',
     alt: 'galleryPhoto2Alt',
-    src: '/images/trabajo2.webp',
+    src: publicAsset('images/trabajo2.webp'),
     width: 765,
     height: 1020,
   },
@@ -30,7 +31,7 @@ const artworks = [
     category: 'filterStyle',
     title: 'art3',
     alt: 'galleryPhoto3Alt',
-    src: '/images/trabajo3.png',
+    src: publicAsset('images/trabajo3.png'),
     width: 852,
     height: 1846,
   },
@@ -39,7 +40,7 @@ const artworks = [
     category: 'filterSalon',
     title: 'art4',
     alt: 'galleryPhoto4Alt',
-    src: '/images/salon1.webp',
+    src: publicAsset('images/salon1.webp'),
     width: 765,
     height: 1020,
   },
@@ -48,7 +49,7 @@ const artworks = [
     category: 'filterStyle',
     title: 'art5',
     alt: 'galleryPhoto5Alt',
-    src: '/images/trabajo4.png',
+    src: publicAsset('images/trabajo4.png'),
     width: 1086,
     height: 1448,
   },
@@ -57,7 +58,7 @@ const artworks = [
     category: 'filterColor',
     title: 'art6',
     alt: 'galleryPhoto6Alt',
-    src: '/images/trabajo5.png',
+    src: publicAsset('images/trabajo5.png'),
     width: 1111,
     height: 1416,
   },
@@ -155,7 +156,7 @@ export default function Home() {
       <section className="salon-section section-shell" id="salon">
         <div className="salon-visual reveal">
           <img
-            src="/images/daniel-alcaraz.png"
+            src={publicAsset('images/daniel-alcaraz.png')}
             width="1130"
             height="1392"
             alt="Daniel Alcaraz"
@@ -168,7 +169,7 @@ export default function Home() {
           <h2>{t('salonTitle')}</h2>
           <p>{t('salonText')}</p>
           <div className="salon-signature">
-            <img src="/images/logo-dark.png" width="62" height="53" alt="" />
+            <img src={publicAsset('images/logo-dark.png')} width="62" height="53" alt="" />
             <span>{t('salonFoot')}</span>
           </div>
           <a href="#servicios" className="text-link dark">

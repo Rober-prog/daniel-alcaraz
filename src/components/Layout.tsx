@@ -11,6 +11,7 @@ const nav = [
   ['gallery', 'galeria'],
   ['contact', 'contacto'],
 ] as const;
+const publicAsset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
 export function Layout() {
   const { t, lang, setLang } = useI18n(),
     { warning } = useDemo(),
@@ -56,7 +57,7 @@ export function Layout() {
       <header className={`header ${!home || scrolled ? 'solid' : ''}`}>
         <Link to="/" className="brand" aria-label="Salón Daniel Alcaraz">
           <img
-            src={`/images/logo-${!home || scrolled ? 'dark' : 'light'}.png`}
+            src={publicAsset(`images/logo-${!home || scrolled ? 'dark' : 'light'}.png`)}
             width="48"
             height="41"
             alt=""
@@ -127,7 +128,7 @@ export function Layout() {
       <footer className="footer">
         <div className="footer-top">
           <Link to="/" className="brand">
-            <img src="/images/logo-light.png" width="48" height="41" alt="" />
+            <img src={publicAsset('images/logo-light.png')} width="48" height="41" alt="" />
             <span>
               DANIEL ALCARAZ<small>{t('footerLine')}</small>
             </span>

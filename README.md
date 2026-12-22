@@ -85,21 +85,17 @@ npm run build
 npm run test:e2e
 ```
 
-Playwright prueba el **bundle compilado** y usa Microsoft Edge instalado (Chromium). Puede reutilizar un `npm run preview` abierto. En otro sistema, cambia `channel: 'msedge'` por `channel: 'chrome'` si Chrome está instalado, o instala Chromium de Playwright y elimina `channel`. No se instalan navegadores automáticamente. Las capturas se regeneran en `docs/screenshots/`; el informe HTML queda en `playwright-report/`.
+Playwright prueba el **bundle compilado** con Chromium. Puede reutilizar un `npm run preview` abierto. Instala el navegador con `npx playwright install chromium` si aún no está disponible. Las capturas se regeneran en `docs/screenshots/`; el informe HTML queda en `playwright-report/`.
 
-## Preparación para Cloudflare Pages
+## Vista previa en GitHub Pages
 
-Estado de la subida autorizada y del acceso protegido: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md). El repositorio privado de GitHub ya está creado; el contenido de la demo espera la activación de Cloudflare Access. La URL provisional de Pages solo muestra una página genérica de preparación.
+La vista previa se publica en [https://rober-prog.github.io/daniel-alcaraz/](https://rober-prog.github.io/daniel-alcaraz/). El código fuente del repositorio sigue siendo privado, pero el sitio y sus datos de demostración son públicos. No contiene reservas, mensajes ni pagos reales.
 
-Configuración de compilación: `npm run build`, directorio de salida **`dist`**, Node 22 LTS, variable `VITE_DEMO_MODE=true`. Se incluye `wrangler.toml` para identificar el proyecto Pages, pero no se ha ejecutado ningún despliegue. Para un checkout reproducible se puede usar `npm ci` con el lockfile.
+El workflow `.github/workflows/pages.yml` valida lint y pruebas y publica al actualizar `main`; también se puede iniciar manualmente desde GitHub Actions. Usa Node 22 y compila con `GITHUB_PAGES=true` para resolver las rutas bajo el prefijo del repositorio. La página puede no estar disponible hasta que GitHub habilite Pages y termine la primera ejecución del workflow.
 
-- `_redirects`: fallback SPA para rutas profundas.
-- `_headers`: CSP, bloqueo de framing, permisos restringidos, `nosniff` y `X-Robots-Tag`.
-- `robots.txt` y meta `noindex,nofollow`; sin sitemap ni datos estructurados del negocio sin verificar.
-- Publicar solo `dist`, nunca la raíz del proyecto: contiene referencias privadas en `assets/`.
-- Si se autoriza una futura preview, protegerla con **Cloudflare Access** antes de compartir. `noindex` no limita el acceso y la agenda de demo no está autenticada.
+El build mantiene `noindex,nofollow`: reduce la indexación en buscadores, pero no restringe el acceso. La ruta `/demo/agenda` es solo una simulación sin autenticación real. Las referencias originales de `assets/` no forman parte del artefacto publicado.
 
-Se conserva Pages según el brief. La [documentación actual de Cloudflare para React](https://developers.cloudflare.com/pages/framework-guides/deploy-a-react-site/) orienta proyectos nuevos a Workers; este entregable es una SPA estática sin funciones y mantiene la configuración de Pages solicitada. Consultar también [compilación Pages](https://developers.cloudflare.com/pages/configuration/build-configuration/), [redirects](https://developers.cloudflare.com/pages/configuration/redirects/) y [headers](https://developers.cloudflare.com/pages/configuration/headers/).
+La configuración anterior de Cloudflare queda separada y no es necesaria para esta preview. Consulta su estado histórico en [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
 
 ## Antes de permitir uso real
 
