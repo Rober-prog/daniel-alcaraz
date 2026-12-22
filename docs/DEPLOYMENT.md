@@ -4,10 +4,18 @@ El usuario autorizó el push y la creación de Cloudflare Pages el 20/12/2026, a
 
 ## GitHub
 
-- Repositorio privado: https://github.com/Rober-prog/daniel-alcaraz
+- Repositorio público: https://github.com/Rober-prog/daniel-alcaraz
 - Rama: `main`.
-- Commit inicial verificado en remoto: `5f2944ea9a5a9d3fc17d3ccb5ec1845874bed937`.
+- Visibilidad cambiada a pública por el propietario el 22/12/2026.
 - Se excluyen `assets/`, dependencias, cachés, credenciales locales y `dist/`. Las fotografías autorizadas para la web están en `public/images/`.
+
+## GitHub Pages
+
+- URL prevista: https://rober-prog.github.io/daniel-alcaraz/
+- El workflow `.github/workflows/pages.yml` valida, compila y despliega desde `main`.
+- La compilación terminó correctamente, pero el sitio de Pages aún no existe (`has_pages: false`): `GITHUB_TOKEN` no puede activarlo con la integración actual.
+- Paso del propietario pendiente: en **Settings → Pages → Build and deployment**, elegir **GitHub Actions** como Source. Después, volver a ejecutar el workflow.
+- El repositorio y la web son públicos; el modo demo no autentica la agenda.
 
 ## Cloudflare Pages
 
@@ -23,6 +31,6 @@ El usuario autorizó el push y la creación de Cloudflare Pages el 20/12/2026, a
 
 ## Verificación previa
 
-Build y lint correctos; 27 pruebas unitarias y de componentes y 6 pruebas de navegador correctas en esta sesión. Assets privados y archivos de credenciales ausentes del índice Git. GitHub confirmó repositorio privado y commit remoto.
+Build, lint y pruebas correctos; GitHub confirmó que el repositorio es público. `assets/`, archivos locales y credenciales no están versionados. La exploración local de patrones de credenciales no encontró coincidencias; Secret Scanning no está habilitado para el repositorio.
 
 La instalación de Wrangler y sus cachés permanecen fuera del código versionado. Las sesiones de GitHub y Cloudflare se usan mediante sus gestores habituales; no se copian tokens a los archivos del proyecto.

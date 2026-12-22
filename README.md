@@ -89,7 +89,7 @@ Playwright prueba el **bundle compilado** con Chromium. Puede reutilizar un `npm
 
 ## Vista previa en GitHub Pages
 
-La URL prevista es [https://rober-prog.github.io/daniel-alcaraz/](https://rober-prog.github.io/daniel-alcaraz/). El código fuente del repositorio sigue siendo privado, pero el sitio y sus datos de demostración serán públicos. La primera publicación está pendiente de activar Pages desde **Settings → Pages → Build and deployment → Source: GitHub Actions**; la cuenta de Actions no tiene permiso para crear el sitio por sí sola.
+La URL prevista es [https://rober-prog.github.io/daniel-alcaraz/](https://rober-prog.github.io/daniel-alcaraz/). El repositorio y el sitio son públicos. No contiene reservas, mensajes ni pagos reales. La primera publicación está pendiente de activar Pages desde **Settings → Pages → Build and deployment → Source: GitHub Actions**; la cuenta de Actions no tiene permiso para crear el sitio por sí sola.
 
 El workflow `.github/workflows/pages.yml` valida lint y pruebas y publica al actualizar `main`; también se puede iniciar manualmente desde GitHub Actions. Usa Node 22 y compila con `GITHUB_PAGES=true` para resolver las rutas bajo el prefijo del repositorio. La página puede no estar disponible hasta que GitHub habilite Pages y termine la primera ejecución del workflow.
 
